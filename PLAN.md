@@ -17,7 +17,7 @@ report. (There will be no application form — see Decisions.)
 | JS | Vanilla, progressive enhancement only (`js/main.js`) |
 | Build step | None — plain files, deployable to any static host |
 | Hero image | `img/DTMGL_SolarEclipse_IMG5105.jpg` |
-| Application form | **Dropped (2026-09-04)** — no public application. All "Apply to attend" links removed; `apply.html` kept in the repo but unlinked |
+| Application form | **Dropped (2026-09-04)** — no public application. All "Apply to attend" links removed; `apply.html` kept in the repo but unlinked. **Travel support form added (2026-10-13)** — homepage hero button "Apply for travel support" → https://forms.gle/FiEXxh7YHubj4cCWA |
 | Accessibility target | WCAG 2.1 Level AA |
 
 ---
